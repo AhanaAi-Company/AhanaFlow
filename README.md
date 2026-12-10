@@ -9,7 +9,7 @@
 [![License: Dual](https://img.shields.io/badge/license-Dual%20(Non--Commercial%20%2F%20Commercial)-blue)](./LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Performance](https://img.shields.io/badge/performance-47.6k%20req%2Fs%20mixed%20load%20%7C%2046.20ms%20vector%20p99-green)](./docs/PRODUCTION_READINESS_REPORT.md)
-[![Compression](https://img.shields.io/badge/compression-88.7%25-orange)](./docs/PRODUCTION_READINESS_REPORT.md)
+[![Compression](https://img.shields.io/badge/compression-97.7%25-orange)](./docs/PRODUCTION_READINESS_REPORT.md)
 
 [Website](https://www.ahanaflow.com) • [Documentation](./docs/) • [API Plans](https://www.ahanaflow.com/#pricing) • [Quick Start](#quick-start)
 
@@ -25,7 +25,7 @@
 - **FIFO Queues** for job processing and async workflows  
 - **Event Streams** with append-only, sequence-indexed access
 - **Vector Search** with exact and HNSW-backed retrieval for a bounded controlled-deployment lane
-- **Compressed WAL** with 50-60% (community) or **88.7%** (pro) storage reduction
+- **Compressed WAL** with 50-60% (community) or **97.7%** (pro) storage reduction
 - **Mode-qualified April 16 performance** with `47,642.31 req/sec` mixed load in compact fast-mode and a frozen `46.20 ms` selective vector p99 lane
 - **Zero external dependencies** — no Redis, no managed infra, just drop in as a library
 
@@ -37,7 +37,7 @@ Use AhanaFlow when you want one runtime for retained state plus integrated vecto
 |--------------|----------|-----------|
 | **Compact fast-mode** | 1.157× Redis on the official pipelined KV lane | N/A |
 | **RESP-compatible lane** | Compatibility-first, slower than Redis today | N/A |
-| **Compression** | 88.7% WAL reduction (Pro) | 4.9× smaller than uncompressed |
+| **Compression** | 97.7% WAL reduction (Pro) | 4.9× smaller than uncompressed |
 | **Features** | KV + TTL + Queues + Streams + Vectors | KV only, no TTL/queues |
 | **Ops Complexity** | One runtime for state + vector packaging | Requires separate Redis server + AUTH/TLS |
 | **Cost** | Self-host has no monthly fee. Planned hosted plans are $9.99 and $19.99/mo | $150–$400/mo for managed Redis |
@@ -172,7 +172,7 @@ Planned hosted prices. Checkout is not open. The same numbers are on [ahanaflow.
 | **Team** | $19.99 / month | Planned hosted plan |
 | **Enterprise** | Email [jeremiah@AhanaAi.com](mailto:jeremiah@AhanaAi.com) | Ask. Not a self-host fee. |
 
-Community compression on the non-commercial license is 50-60%. A commercial license is what unlocks the Pro dictionary (88.7%).
+Community compression on the non-commercial license is 50-60%. A commercial license is what unlocks the Pro dictionary (97.7%).
 
 ### Get a commercial license
 
